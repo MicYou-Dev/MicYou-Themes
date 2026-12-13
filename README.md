@@ -29,6 +29,7 @@ MicYou 的主题目录与主题包仓库。
 
 | 预览 | ID | 名称 | 描述 | 版本 | 作者 | 主题色 |
 | --- | --- | --- | --- | --- | --- | --- |
+| ![Catppuccin](theme/catppuccin/preview.png) | `catppuccin` | Catppuccin | Catppuccin：低饱和的柔和配色，浅色使用 Latte，深色使用 Mocha。 | 1.0.0 | NoNameLeGo | 接管主题色 |
 | ![Default Blue](theme/default-blue/preview.png) | `default-blue` | Default Blue | MicYou 的默认蓝色主题，提供浅色和深色 Material 3 主题变量。 | 1.0.0 | MicYou | 接管主题色 |
 | ![Glassmorphism](theme/ios-liquidglass/preview.png) | `ios-liquidglass` | Glassmorphism | Glassmorphism：清透玻璃材质，加深边缘与镜面高光，连续圆角与弹性交互曲线，不接管主题色。 | 1.1.1 | MXDexRazero | 不接管主题色 |
 | ![Neon Pulse](theme/neon-pluse/preview.png) | `neon-pulse` | Neon Pulse | 霓虹青、品红与酸性绿构成的实验性赛博主题。 | 0.1.0 | MicYou | 接管主题色 |
