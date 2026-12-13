@@ -2,6 +2,18 @@
   "version": 1,
   "themes": [
     {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "version": "1.0.0",
+      "author": "NoNameLeGo",
+      "description": "Catppuccin：低饱和的柔和配色，浅色使用 Latte，深色使用 Mocha。",
+      "entry": "theme.css",
+      "preview": "preview.png",
+      "minAppVersion": "2.0.0-alpha1",
+      "controlsThemeColor": true,
+      "resourceUrl": "theme/catppuccin"
+    },
+    {
       "id": "default-blue",
       "name": "Default Blue",
       "version": "1.0.0",

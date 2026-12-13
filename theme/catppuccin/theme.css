@@ -1,0 +1,57 @@
+/* Catppuccin for MicYou - light: Latte, dark: Mocha.
+ * Palette colours from catppuccin/catppuccin (MIT).
+ */
+
+:root,
+:root[class] {
+  --background: 220 23% 95%;
+  --foreground: 234 16% 35%;
+  --surface: 220 23% 95%;
+  --on-surface: 234 16% 35%;
+  --surface-bright: 223 16% 83%;
+  --surface-container: 220 22% 92%;
+  --surface-container-low: 220 21% 89%;
+  --surface-variant: 225 14% 77%;
+  --on-surface-variant: 233 10% 47%;
+  --outline: 227 12% 71%;
+  --border: 225 14% 77%;
+  --primary: 266 85% 58%;
+  --on-primary: 220 23% 95%;
+  --primary-container: 261 59% 89%;
+  --on-primary-container: 234 16% 35%;
+  --secondary: 223 16% 83%;
+  --on-secondary: 234 16% 35%;
+  --secondary-container: 225 14% 77%;
+  --on-secondary-container: 234 16% 35%;
+  --tertiary: 183 74% 35%;
+  --on-tertiary: 220 23% 95%;
+  --error: 347 87% 44%;
+  --on-error: 220 23% 95%;
+}
+
+:root.dark,
+html.dark[class] {
+  --background: 240 21% 15%;
+  --foreground: 226 64% 88%;
+  --surface: 240 21% 15%;
+  --on-surface: 226 64% 88%;
+  --surface-bright: 237 16% 23%;
+  --surface-container: 240 21% 12%;
+  --surface-container-low: 240 23% 9%;
+  --surface-variant: 234 13% 31%;
+  --on-surface-variant: 228 24% 72%;
+  --outline: 232 12% 39%;
+  --border: 234 13% 31%;
+  --primary: 267 84% 81%;
+  --on-primary: 240 23% 9%;
+  --primary-container: 259 20% 35%;
+  --on-primary-container: 226 64% 88%;
+  --secondary: 237 16% 23%;
+  --on-secondary: 226 64% 88%;
+  --secondary-container: 234 13% 31%;
+  --on-secondary-container: 226 64% 88%;
+  --tertiary: 170 57% 73%;
+  --on-tertiary: 240 23% 9%;
+  --error: 343 81% 75%;
+  --on-error: 240 23% 9%;
+}
